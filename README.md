@@ -100,7 +100,7 @@ brew install --cask betoxf/tap/usagebar
 
 Some of my active products remain private while they are in development.
 
-- **[Teams Chat Backup](https://chromewebstore.google.com/detail/teams-chat-backup/ijpmkkmgpdjdjpgmochlhadmmdmmncjm)** `Chrome extension` — Back up and export Microsoft Teams chats and channels to PDF, HTML or TXT, with a private local viewer and search; nothing is uploaded. Used by 944 people on the Chrome Web Store.
+- **[Teams Chat Backup](https://chromewebstore.google.com/detail/teams-chat-backup/ijpmkkmgpdjdjpgmochlhadmmdmmncjm)** `Chrome extension` — Back up and export Microsoft Teams chats and channels to PDF, HTML or TXT, with a private local viewer and search; nothing is uploaded. Used by 944 people on the Chrome Web Store. [teamschatbackup.com](https://teamschatbackup.com)
 - **MeshSystem** `Private` — A 3D and IFC workspace for construction projects and building operations.
 - **Postura** `Prototype` — Apple Watch and iPhone posture-sensing research with 3D feedback.
 - **Omma Trucking** `Private` — A transportation and logistics platform for dispatch, fleet, drivers, payroll, and documents, on web and mobile.
